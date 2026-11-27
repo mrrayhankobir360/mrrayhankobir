@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <!-- CSS ফাইল লিংক -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- ফন্ট ও আইকনের জন্য FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- নেভিগেশন বার -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Port<span>folio.</span></div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="index.html">Pages</a></li>
+            </ul>
+            <div class="menu-btn" id="menuBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- হিরো সেকশন -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h3>Hello, It's Me</h3>
+            <h1>Your Name</h1>
+            <h3>And I'm a <span class="typing-text">Web Developer</span></h3>
+            <p>আমি একজন প্যাশনেট ওয়েব ডেভেলপার। আমি আধুনিক, রেসপনসিভ এবং ইউজার-ফ্রেন্ডলি ওয়েবসাইট তৈরি করতে ভালোবাসি।</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <a href="#contact" class="btn">Hire Me</a>
+        </div>
+        <div class="hero-img">
+            <!-- assets/image ফোল্ডারে আপনার ছবি রেখে নাম পরিবর্তন করে দিন -->
+            <img src="assets/image/profile.jpg" alt="Profile Picture" onerror="this.src='https://via.placeholder.com/350'">
+        </div>
+    </section>
+
+    <!-- অ্যাবাউট সেকশন -->
+    <section id="about" class="about">
+        <h2 class="heading">About <span>Me</span></h2>
+        <div class="about-content">
+            <p>আমি গত ২ বছর ধরে ওয়েব ডিজাইন এবং ডেভেলপমেন্ট নিয়ে কাজ করছি। ক্লায়েন্টের চাহিদা অনুযায়ী ক্লিন কোড এবং আকর্ষণীয় ডিজাইন তৈরি করাই আমার মূল লক্ষ্য। নতুন প্রযুক্তি শেখা এবং সমস্যা সমাধান করতে আমি সবসময় আগ্রহী।</p>
+        </div>
+    </section>
+
+    <!-- স্কিলস সেকশন -->
+    <section id="skills" class="skills">
+        <h2 class="heading">My <span>Skills</span></h2>
+        <div class="skills-container">
+            <div class="skill-box">
+                <i class="fab fa-html5"></i>
+                <h3>HTML5</h3>
+            </div>
+            <div class="skill-box">
+                <i class="fab fa-css3-alt"></i>
+                <h3>CSS3</h3>
+            </div>
+            <div class="skill-box">
+                <i class="fab fa-js"></i>
+                <h3>JavaScript</h3>
+            </div>
+            <div class="skill-box">
+                <i class="fab fa-react"></i>
+                <h3>React / UI</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- প্রজেক্টস সেকশন -->
+    <section id="projects" class="projects">
+        <h2 class="heading">Latest <span>Projects</span></h2>
+        <div class="projects-container">
+            <div class="project-card">
+                <img src="assets/image/project1.jpg" alt="Project 1" onerror="this.src='https://via.placeholder.com/400x250'">
+                <div class="project-info">
+                    <h4>E-Commerce Website</h4>
+                    <p>HTML, CSS এবং JavaScript দিয়ে তৈরি একটি পূর্ণাঙ্গ অনলাইন শপ।</p>
+                    <a href="#" class="btn-small">Live Demo</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="assets/image/project2.jpg" alt="Project 2" onerror="this.src='https://via.placeholder.com/400x250'">
+                <div class="project-info">
+                    <h4>Agency Landing Page</h4>
+                    <p>মডার্ন ডিজাইন এবং অ্যানিমেশন সমৃদ্ধ একটি বিজনেস ওয়েবসাইট।</p>
+                    <a href="#" class="btn-small">Live Demo</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="assets/image/project3.jpg" alt="Project 3" onerror="this.src='https://via.placeholder.com/400x250'">
+                <div class="project-info">
+                    <h4>Weather App</h4>
+                    <p>API ব্যবহার করে তৈরি রিয়েল-টাইম আবহাওয়া জানার অ্যাপ্লিকেশন।</p>
+                    <a href="#" class="btn-small">Live Demo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- কন্টাক্ট সেকশন -->
+    <section id="contact" class="contact">
+        <h2 class="heading">Contact <span>Me</span></h2>
+        <form id="contactForm">
+            <div class="input-box">
+                <input type="text" id="name" placeholder="Full Name" required>
+                <input type="email" id="email" placeholder="Email Address" required>
+            </div>
+            <textarea id="message" rows="6" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <!-- ফুটার -->
+    <footer>
+        <p>&copy; 2026 Your Name | All Rights Reserved.</p>
+    </footer>
+
+    <!-- JavaScript ফাইল লিংক -->
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
